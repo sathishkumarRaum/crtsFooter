@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "crts-footer",
+    "libraryId": "6bfba816-ee95-42a1-82dd-d26e071d75b9",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "crts-footer",
+    "solutionShortDescription": "crts-footer description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

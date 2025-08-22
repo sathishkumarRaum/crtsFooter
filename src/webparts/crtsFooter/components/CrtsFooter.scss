@@ -1,0 +1,126 @@
+/*************************************************** Custom Font ***************** CSS ****************/
+@font-face {
+  font-family: NextArabic;
+  src: url("../assets/NextArabicRegular.ttf");
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+div,
+span,
+body {
+  font-family: "NextArabic";
+}
+body {
+  margin: 0;
+  padding: 0;
+  color: #2a2a2a;
+}
+/************************* Common Styling **************/
+.cmn_header_tit.dis_flex {
+  justify-content: space-between;
+
+  align-items: center;
+  h3 {
+    font-size: 18px !important;
+    font-weight: normal !important;
+    text-transform: uppercase;
+    color: #2a2a2a;
+  }
+  a {
+    text-decoration: underline;
+    text-transform: capitalize;
+  }
+}
+.main_content {
+  padding: 0 5%;
+}
+/******************** Footer Section ****************/
+footer {
+  background: #113c64;
+  padding: 50px;
+  margin-top: 25px;
+  padding-bottom: 20px;
+  .ant-row {
+    align-items: center;
+  }
+}
+.footer_sos_icon h4 {
+  font-weight: 600;
+  color: #fff;
+  padding-left: 130px;
+}
+img.footer_sec_logo {
+  max-width: 300px;
+}
+ul.footer_social_icon li svg {
+  width: 18px;
+  path {
+    fill: #fff !important;
+  }
+}
+ul.footer_social_icon li a {
+  height: 45px;
+  width: 45px;
+  line-height: 50px;
+  background: #fff !important;
+  border-radius: 50%;
+  margin: 0px 5px;
+  display: inline-block;
+  text-align: center;
+  img {
+    filter: brightness(0) saturate(100%) invert(17%) sepia(55%) saturate(1070%)
+      hue-rotate(175deg) brightness(100%) contrast(97%);
+  }
+}
+ul.footer_social_icon {
+  list-style: none;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  margin-bottom: 0px;
+}
+.footer_address p {
+  text-transform: uppercase;
+  font-size: 18px !important;
+  margin: auto;
+  margin-top: 10px;
+  line-height: 20px;
+  color: #fff;
+}
+
+.footer_address {
+  text-align: center;
+}
+.copy_right {
+  text-align: center;
+  border-top: 1px solid #fff;
+  margin-top: 15px;
+  padding-top: 20px;
+  h6 {
+    color: #fff;
+  }
+}
+
+.prof_image_outer img {
+  margin-top: 7px;
+}
+.prof_image_outer {
+  height: 120px;
+  width: 120px;
+  border-radius: 50%;
+  border: 3px solid #91703d;
+  margin: auto;
+  line-height: 120px;
+  font-weight: bold;
+  letter-spacing: 0px;
+  font-size: 26px !important;
+}
+.footer_logo img {
+  filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%)
+    hue-rotate(93deg) brightness(103%) contrast(103%);
+}

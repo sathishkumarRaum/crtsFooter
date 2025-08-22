@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "crts-footer-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/crtsFooter/CrtsFooterWebPart.js",
+          "manifest": "./src/webparts/crtsFooter/CrtsFooterWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CrtsFooterWebPartStrings": "lib/webparts/crtsFooter/loc/{locale}.js"
+  }
+}
